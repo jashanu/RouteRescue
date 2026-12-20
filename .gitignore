@@ -6,13 +6,13 @@ __pycache__/
 .pytest_cache/
 
 # Data files
-data/raw/
-data/processed/
-data/external/
+/data/raw/
+/data/processed/
+/data/external/
 
 # Generated models and outputs
-models/
-outputs/
+/models/
+/outputs/
 *.joblib
 *.pkl
 
@@ -26,7 +26,7 @@ outputs/
 
 # Node and frontend builds
 node_modules/
-frontend/dist/
+/frontend/dist/
 *.tsbuildinfo
 
 # IDE
